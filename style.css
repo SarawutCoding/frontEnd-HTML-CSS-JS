@@ -5,5 +5,29 @@
 }
 
 header{
-    background-color: green;
+    background-color: chartreuse;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    .logo{
+        img{
+            width: 80px;
+            height: 80px;
+        }
+    }
+    .bar{
+        ul{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            
+            li{
+                list-style: none;
+            }
+        }
+    }
 }
