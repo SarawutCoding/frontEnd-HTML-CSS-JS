@@ -7,3 +7,4 @@ const navbarFuntion = () => {
         .then(html => document.querySelector('#navbar').innerHTML = html)
         .catch(err => console.error(err));
 }
+navbarFuntion();
