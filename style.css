@@ -12,5 +12,16 @@ li{list-style: none;}
 
 /* Navbar */
 /*============================================*/
+.TabNav{
+    background-color: brown;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+}
 
+.logo img{
+    width: auto;
+    height: 80px;
+}
 /*============================================*/
